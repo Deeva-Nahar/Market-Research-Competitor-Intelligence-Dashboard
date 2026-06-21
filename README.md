@@ -157,8 +157,4 @@ The dashboard enables organizations to evaluate competitor performance, identify
 
 ---
 
-Author
 
-Deeva Nahar
-
-MBA | Business Analytics | Power BI | Market Research | Business Intelligence
